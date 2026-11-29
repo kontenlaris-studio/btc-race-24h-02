@@ -1,3 +1,15 @@
+<div align="center">
+  <img src="assets/logo.png?v=1" width="280" alt="btc-race-24h-02 logo">
+
+# btc-race-24h-02
+
+*Dip-buy-and-hold cbBTC bot for make.fun BTC race 24h — dev +$20.21*
+
+[![TypeScript](https://img.shields.io/badge/TypeScript-0A1931?style=for-the-badge&logo=typescript&logoColor=white&labelColor=FF7A00&color=0A1931)](https://www.typescriptlang.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-0A1931?style=for-the-badge&labelColor=FF7A00&color=0A1931)](LICENSE)
+[![By Kontenlaris Studio](https://img.shields.io/badge/By-Kontenlaris%20Studio-0A1931?style=for-the-badge&labelColor=FF7A00&color=0A1931)](https://github.com/kontenlaris-studio)
+</div>
+
 [![make.fun · btc-race-24h-20261130-0200](https://make.fun/badge/btc-race-24h-20261130-0200.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
 [![rank](https://make.fun/badge/btc-race-24h-20261130-0200/kontenlaris-studio/btc-race-24h-02/rank.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
 [![reward](https://make.fun/badge/btc-race-24h-20261130-0200/kontenlaris-studio/btc-race-24h-02/reward.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
